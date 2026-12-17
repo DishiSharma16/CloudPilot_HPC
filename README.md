@@ -115,11 +115,15 @@ docker compose up -d --build
 
 ### 4. Open the dashboard
 
-| Service | URL |
-|---|---|
-| Dashboard | http://localhost:8501 |
-| API | http://localhost:8001 |
-| API Documentation | http://localhost:8001/docs |
+Once the application is running locally using Docker Compose:
+
+Dashboard: http://localhost:8501
+
+FastAPI Server: http://localhost:8001
+
+API Documentation: http://localhost:8001/docs
+
+These addresses are accessible locally on the machine running the application. They are not publicly hosted links.
 
 To stop the application:
 
